@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "donutauction",
+  "version": "1.0.0",
+  "name": "Donut Auction",
+  "description": "Stream auction overlay: pick a block, set a timer and minimum, track /pay bids on a leaderboard.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.auction.AuctionMod"] },
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
